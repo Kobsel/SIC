@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2oukv5gmx1fo"]
+
+[ext_resource type="Script" uid="uid://jq5c4nsfs0fh" path="res://scripts/config/SimulationConfig.gd" id="1_wgtlb"]
+
+[node name="SimulationConfig" type="Node"]
+script = ExtResource("1_wgtlb")

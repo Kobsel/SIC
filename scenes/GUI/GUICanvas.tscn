@@ -1,0 +1,25 @@
+[gd_scene load_steps=8 format=3 uid="uid://disltuwgaw53q"]
+
+[ext_resource type="PackedScene" uid="uid://c70mgy408jwij" path="res://scenes/GUI/ConfigEditor.tscn" id="1_3y12v"]
+[ext_resource type="PackedScene" uid="uid://57uhe40vj4rs" path="res://scenes/GUI/Finder.tscn" id="2_mc2u2"]
+[ext_resource type="PackedScene" uid="uid://ku7rp78feqau" path="res://scenes/GUI/LoadScene.tscn" id="3_kdpol"]
+[ext_resource type="PackedScene" uid="uid://m36s6wgfex58" path="res://scenes/GUI/Planet_Editor.tscn" id="4_764ct"]
+[ext_resource type="PackedScene" uid="uid://hkjavcdpirbj" path="res://scenes/GUI/SaveFile.tscn" id="5_qljdo"]
+[ext_resource type="PackedScene" uid="uid://d0ora5unheyum" path="res://scenes/GUI/TransmissionManager.tscn" id="6_1n4r5"]
+[ext_resource type="PackedScene" uid="uid://bywdkr3oucmdd" path="res://scenes/GUI/TransmissionCreator.tscn" id="7_ypg0k"]
+
+[node name="GuiCanvas" type="CanvasLayer"]
+
+[node name="ConfigEditor" parent="." instance=ExtResource("1_3y12v")]
+
+[node name="Finder" parent="." instance=ExtResource("2_mc2u2")]
+
+[node name="LoadScene" parent="." instance=ExtResource("3_kdpol")]
+
+[node name="Planet Editor" parent="." instance=ExtResource("4_764ct")]
+
+[node name="SaveFile" parent="." instance=ExtResource("5_qljdo")]
+
+[node name="TransmissionManager" parent="." instance=ExtResource("6_1n4r5")]
+
+[node name="TransmissionCreator" parent="." instance=ExtResource("7_ypg0k")]

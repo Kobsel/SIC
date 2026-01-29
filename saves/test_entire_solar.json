@@ -1,0 +1,222 @@
+{
+		"planets": [
+			{
+				"name": "Mercury",
+				"radius": 2439.7,
+				"mass": 3.3011e23,
+				"color": "#8C7853",
+				"orbital_elements": {
+					"semi_major_axis": 57909050.0,
+					"eccentricity": 0.2056,
+					"inclination": 7.005,
+					"argument_of_periapsis": 77.5,
+					"longitude_ascending_node": 48.3,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": false,
+					"communication_capable": true,
+					"surface_color": "#8C7853"
+				}
+			},
+			{
+				"name": "Venus",
+				"radius": 6051.8,
+				"mass": 4.8675e24,
+				"color": "#FFB649",
+				"orbital_elements": {
+					"semi_major_axis": 108.2e6,
+					"eccentricity": 0.007,
+					"inclination": 3.4,
+					"argument_of_periapsis": 131.6,
+					"longitude_ascending_node": 76.7,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#FFB649",
+					"atmosphere_color": "#FFA500"
+				}
+			},
+			{
+				"name": "Earth",
+				"radius": 6371.0,
+				"mass": 5.972e24,
+				"color": "#6B93D6",
+				"orbital_elements": {
+					"semi_major_axis": 149.6e6,
+					"eccentricity": 0.017,
+					"inclination": 0.0,
+					"argument_of_periapsis": 0.0,
+					"longitude_ascending_node": 0.0,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#6B93D6",
+					"atmosphere_color": "#87CEEB"
+				},
+				"satellites": [
+					{
+						"name": "ISS",
+						"id": "0001",
+						"radius": 0.5,
+						"mass": 420000.0,
+						"color": "#6B9FFF",
+						"orbital_elements": {
+							"semi_major_axis": 6771.0,
+							"eccentricity": 0.0,
+							"inclination": 51.6,
+							"argument_of_periapsis": 0.0,
+							"longitude_ascending_node": 0.0
+						}
+					}
+				],
+				"moons": [
+					{
+						"name": "Moon",
+						"radius": 1737.4,
+						"mass": 7.342e22,
+						"color": "#C0C0C0",
+						"orbital_elements": {
+							"semi_major_axis": 384400,
+							"eccentricity": 0.055,
+							"inclination": 5.1,
+							"argument_of_periapsis": 0.0,
+							"longitude_ascending_node": 0.0,
+							"mean_anomaly": 0.0
+						},
+						"physical_properties": {
+							"has_atmosphere": false,
+							"communication_capable": true,
+							"surface_color": "#C0C0C0"
+						}
+					}
+				]
+			},
+			{
+				"name": "Mars",
+				"radius": 3389.5,
+				"mass": 6.4171e23,
+				"color": "#CD5C5C",
+				"orbital_elements": {
+					"semi_major_axis": 227.9e6,
+					"eccentricity": 0.093,
+					"inclination": 1.85,
+					"argument_of_periapsis": 286.5,
+					"longitude_ascending_node": 49.6,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#CD5C5C",
+					"atmosphere_color": "#D2691E"
+				},
+				"moons": [
+					{
+						"name": "Phobos",
+						"radius": 11.1,
+						"mass": 1.066e16,
+						"color": "#8C7853",
+						"orbital_elements": {
+							"semi_major_axis": 9376,
+							"eccentricity": 0.015,
+							"inclination": 1.08,
+							"argument_of_periapsis": 0.0,
+							"longitude_ascending_node": 0.0,
+							"mean_anomaly": 0.0
+						},
+						"physical_properties": {
+							"has_atmosphere": false,
+							"communication_capable": true,
+							"surface_color": "#8C7853"
+						}
+					}
+				]
+			},
+			{
+				"name" : "Jupiter",
+				"radius" : 69911,
+				"mass" : 1.898e27,
+				"color" : "#C88B3A",
+				"orbital_elements" : {
+					"semi_major_axis": 7.785e8,
+					"eccentricity": 0.0484,
+					"inclination": 1.304,
+					"argument_of_periapsis": 274.3,
+					"longitude_ascending_node": 100.464,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#C88B3A",
+					"atmosphere_color": "#E8C9A0"
+				}
+			},
+			{
+				"name" : "Saturn",
+				"radius" : 58232,
+				"mass" : 5.683e26,
+				"color" : "#FAD5A5",
+				"orbital_elements" : {
+					"semi_major_axis": 1.426e9,
+					"eccentricity": 0.0565,
+					"inclination": 2.486,
+					"argument_of_periapsis": 338.04,
+					"longitude_ascending_node": 113.662,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#FAD5A5",
+					"atmosphere_color": "#F4E4C1"
+				}
+			},
+			{
+				"name" : "Uranus",
+				"radius" : 25362,
+				"mass" : 8.681e25,
+				"color" : "#4FD0E7",
+				"orbital_elements" : {
+					"semi_major_axis": 2.870e9,
+					"eccentricity": 0.0472,
+					"inclination": 0.77264,
+					"argument_of_periapsis": 96.937,
+					"longitude_ascending_node": 74.02,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#4FD0E7",
+					"atmosphere_color": "#AEE5EE"
+				}
+			},
+			{
+				"name" : "Neptune",
+				"radius" : 24622,
+				"mass" : 1.024e26,
+				"color" : "#4166F5",
+				"orbital_elements" : {
+					"semi_major_axis": 4.498e9,
+					"eccentricity": 0.00859,
+					"inclination": 1.77,
+					"argument_of_periapsis": 273.18,
+					"longitude_ascending_node": 131.784,
+					"mean_anomaly": 0.0
+				},
+				"physical_properties": {
+					"has_atmosphere": true,
+					"communication_capable": true,
+					"surface_color": "#4166F5",
+					"atmosphere_color": "#7B9FFF"
+				}
+			}
+			
+		]
+	}

@@ -1,0 +1,229 @@
+{
+	"planets": [
+		{
+			"color": "#8c7853",
+			"mass": 330110000000000013107200.0,
+			"moons": [],
+			"name": "Mercury",
+			"orbital_elements": {
+				"argument_of_periapsis": 29.1983,
+				"eccentricity": 0.2056,
+				"inclination": 7.005,
+				"longitude_ascending_node": 48.3,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 57909050.0,
+				"true_anomaly": 103.4784
+			},
+			"radius": 2439.7,
+			"satellites": []
+		},
+		{
+			"color": "#ffb649",
+			"mass": 4867500000000000349175808.0,
+			"moons": [],
+			"name": "Venus",
+			"orbital_elements": {
+				"argument_of_periapsis": 54.8426,
+				"eccentricity": 0.007,
+				"inclination": 3.4,
+				"longitude_ascending_node": 76.7,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 108200000.0,
+				"true_anomaly": 115.3921
+			},
+			"radius": 6051.8,
+			"satellites": []
+		},
+		{
+			"color": "#6b93d6",
+			"mass": 5972000000000000327155712.0,
+			"moons": [
+				{
+					"color": "#c0c0c0",
+					"mass": 73419999999999996854272.0,
+					"moons": [],
+					"name": "Moon",
+					"orbital_elements": {
+						"argument_of_periapsis": 267,
+						"eccentricity": 0.04087,
+						"inclination": 0.1551,
+						"longitude_ascending_node": 257.9643,
+						"mean_anomaly": 0.0,
+						"semi_major_axis": 384400.0,
+						"true_anomaly": 276.0207
+					},
+					"radius": 1737.4,
+					"satellites": [
+						{
+							"color": "#ffffff",
+							"mass": 4000.0,
+							"moons": [],
+							"name": "s2",
+							"orbital_elements": {
+								"argument_of_periapsis": 0.0,
+								"eccentricity": 0.0,
+								"inclination": 90.0,
+								"longitude_ascending_node": 0.0,
+								"mean_anomaly": 0.0,
+								"semi_major_axis": 76371.0,
+								"true_anomaly": 0.0122981218656885
+							},
+							"radius": 10.0,
+							"satellites": []
+						}
+					]
+				}
+			],
+			"name": "Earth",
+			"orbital_elements": {
+				"argument_of_periapsis": 316.8637,
+				"eccentricity": 0.017,
+				"inclination": 0.0037,
+				"longitude_ascending_node": 144.8498,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 149600000.0,
+				"true_anomaly": 339.1463
+			},
+			"radius": 6371.0,
+			"satellites": [
+				{
+					"color": "#6b9fff",
+					"mass": 420000.0,
+					"moons": [],
+					"name": "ISS",
+					"orbital_elements": {
+						"argument_of_periapsis": 0.0,
+						"eccentricity": 0.0,
+						"inclination": 51.6,
+						"longitude_ascending_node": 0.0,
+						"mean_anomaly": 0.0,
+						"semi_major_axis": 6771.0,
+						"true_anomaly": 276.0207
+					},
+					"radius": 0.5,
+					"satellites": []
+				},
+				{
+					"color": "#ffffff",
+					"mass": 4000.0,
+					"moons": [],
+					"name": "s1",
+					"orbital_elements": {
+						"argument_of_periapsis": 0.0,
+						"eccentricity": 0.0,
+						"inclination": 0.0,
+						"longitude_ascending_node": 0.0,
+						"mean_anomaly": 0.0,
+						"semi_major_axis": 76371.0,
+						"true_anomaly": 0.110915311113686
+					},
+					"radius": 10.0,
+					"satellites": []
+				}
+			]
+		},
+		{
+			"color": "#cd5c5c",
+			"mass": 641710000000000034078720.0,
+			"moons": [
+				{
+					"color": "#8c7853",
+					"mass": 10660000000000000.0,
+					"moons": [],
+					"name": "Phobos",
+					"orbital_elements": {
+						"argument_of_periapsis": 0.0,
+						"eccentricity": 0.015,
+						"inclination": 1.08,
+						"longitude_ascending_node": 0.0,
+						"mean_anomaly": 0.0,
+						"semi_major_axis": 9376.0,
+						"true_anomaly": 0.871054836070724
+					},
+					"radius": 11.1,
+					"satellites": []
+				}
+			],
+			"name": "Mars",
+			"orbital_elements": {
+				"argument_of_periapsis": 286.5,
+				"eccentricity": 0.093,
+				"inclination": 1.85,
+				"longitude_ascending_node": 49.6,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 227900000.0,
+				"true_anomaly": 296.5791
+			},
+			"radius": 3389.5,
+			"satellites": []
+		},
+		{
+			"color": "#c88b3a",
+			"mass": 1897999999999999949903233024.0,
+			"moons": [],
+			"name": "Jupiter",
+			"orbital_elements": {
+				"argument_of_periapsis": 274.3,
+				"eccentricity": 0.0484,
+				"inclination": 1.304,
+				"longitude_ascending_node": 100.464,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 778500000.0,
+				"true_anomaly": 92.5447
+			},
+			"radius": 69911.0,
+			"satellites": []
+		},
+		{
+			"color": "#fad5a5",
+			"mass": 568299999999999939409084416.0,
+			"moons": [],
+			"name": "Saturn",
+			"orbital_elements": {
+				"argument_of_periapsis": 338.04,
+				"eccentricity": 0.0565,
+				"inclination": 2.486,
+				"longitude_ascending_node": 113.662,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 1426000000.0,
+				"true_anomaly": 269.5469
+			},
+			"radius": 58232.0,
+			"satellites": []
+		},
+		{
+			"color": "#4fd0e7",
+			"mass": 86810000000000006505365504.0,
+			"moons": [],
+			"name": "Uranus",
+			"orbital_elements": {
+				"argument_of_periapsis": 96.937,
+				"eccentricity": 0.0472,
+				"inclination": 0.77264,
+				"longitude_ascending_node": 74.02,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 2870000000.0,
+				"true_anomaly": 254.0215
+			},
+			"radius": 25362.0,
+			"satellites": []
+		},
+		{
+			"color": "#4166f5",
+			"mass": 102399999999999991410065408.0,
+			"moons": [],
+			"name": "Neptune",
+			"orbital_elements": {
+				"argument_of_periapsis": 273.18,
+				"eccentricity": 0.00859,
+				"inclination": 1.77,
+				"longitude_ascending_node": 131.784,
+				"mean_anomaly": 0.0,
+				"semi_major_axis": 4498000000.0,
+				"true_anomaly": 314.1716
+			},
+			"radius": 24622.0,
+			"satellites": []
+		}
+	]
+}

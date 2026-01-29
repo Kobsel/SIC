@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://vu7yrrkncy6t"]
+
+[ext_resource type="Script" uid="uid://cfa6umfw47jmd" path="res://scripts/managers/InputManager.gd" id="1_y3b4g"]
+
+[node name="InputManager" type="Node3D"]
+script = ExtResource("1_y3b4g")

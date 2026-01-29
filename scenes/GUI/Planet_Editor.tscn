@@ -1,0 +1,312 @@
+[gd_scene load_steps=8 format=3 uid="uid://m36s6wgfex58"]
+
+[ext_resource type="Script" uid="uid://bygop22eqmuno" path="res://scripts/GUI/planet_editor.gd" id="1_hb7ku"]
+[ext_resource type="StyleBox" uid="uid://bynue583mbvag" path="res://gui_styles/Planet_Editor.tres" id="1_yybje"]
+
+[sub_resource type="Theme" id="Theme_t8ywf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nclft"]
+bg_color = Color(0.0912179, 0.146964, 0.305306, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycveb"]
+bg_color = Color(0.843998, 0, 0.267763, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h4omb"]
+bg_color = Color(1, 0.492475, 0.537971, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8axgs"]
+bg_color = Color(1, 0.176471, 0.356863, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Planet Editor" type="PanelContainer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 171.68
+offset_bottom = -499.136
+grow_horizontal = 0
+theme_override_styles/panel = ExtResource("1_yybje")
+script = ExtResource("1_hb7ku")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 20
+text = "Edit Node
+----------------------------------------"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = SubResource("Theme_t8ywf")
+
+[node name="Base" type="MarginContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 7
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/VBoxContainer/Base"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nclft")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Name: "
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="IDField" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/IDField"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "ID: "
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/IDField"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Radius (km):"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Mass (kg):"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Base/VBoxContainer"]
+layout_mode = 2
+
+[node name="Orbit" type="MarginContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_nclft")
+
+[node name="OrbitParameters" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Orbit Paramters:"
+
+[node name="Semi-major-axis" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/Semi-major-axis"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "a (km):"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/Semi-major-axis"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="Eccentricity" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/Eccentricity"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "e:"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/Eccentricity"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="OmegaDegree" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/OmegaDegree"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "ω:"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/OmegaDegree"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="InclinationDegree" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/InclinationDegree"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "i"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/InclinationDegree"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="BigOmegaDegree" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/BigOmegaDegree"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Ω:"
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/BigOmegaDegree"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="TrueAnomalyField" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/TrueAnomalyField"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "True Anomaly: "
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer/Orbit/OrbitParameters/TrueAnomalyField"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="Color" type="MarginContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_bottom = 7
+
+[node name="ColorContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Color"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Colors:"
+
+[node name="MeshColor" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer/MeshColor"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Mesh:"
+
+[node name="ColorPickerButton" type="ColorPickerButton" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer/MeshColor"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="OrbitColor" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer/OrbitColor"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Orbit:"
+
+[node name="ColorPickerButton" type="ColorPickerButton" parent="MarginContainer/VBoxContainer/VBoxContainer/Color/ColorContainer/OrbitColor"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 7
+theme_override_constants/margin_bottom = 14
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="Moons" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Moons"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Moons:"
+
+[node name="ItemList" type="ItemList" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Moons"]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Moons"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Moons/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Add Moon"
+
+[node name="Satellites" type="VBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Satellites"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Satellites"
+
+[node name="ItemList" type="ItemList" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Satellites"]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Satellites"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer/MarginContainer/VBoxContainer/Satellites/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Add satellite"
+
+[node name="DeleteBody" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_styles/hover = SubResource("StyleBoxFlat_ycveb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h4omb")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8axgs")
+text = "Delete Body"

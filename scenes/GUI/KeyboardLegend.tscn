@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjiim7wxrurb2"]
+
+[ext_resource type="Theme" uid="uid://cpygudpj2nxua" path="res://gui_styles/font_theme.tres" id="1_jqamh"]
+[ext_resource type="StyleBox" uid="uid://bynue583mbvag" path="res://gui_styles/Planet_Editor.tres" id="2_0mu3g"]
+
+[node name="PanelContainer" type="PanelContainer"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -275.25
+offset_right = 320.0
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_jqamh")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = ExtResource("2_0mu3g")
+text = "Key Inputs:
+--------------------
+(P) - Pause
+(C) - Activate Mouse Capture
+(ESC) - Deactivate Mouse Capture
+(W) - Camera Up
+(A) - Camera Left
+(S) - Camera Down
+(D) - Camera Right"

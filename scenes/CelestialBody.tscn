@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://ojy8r3uk8in4"]
+
+[ext_resource type="Script" uid="uid://c5tuc6txrnn12" path="res://scripts/Solar System/celestial_Body.gd" id="1_88g30"]
+
+[node name="CelestialBody" type="Node3D"]
+script = ExtResource("1_88g30")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+
+[node name="Orbiters" type="Node3D" parent="."]
+
+[node name="Orbits" type="Node3D" parent="."]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dvqf36r6jtcro"]
+
+[ext_resource type="Script" uid="uid://cpyyxqe6k3u5i" path="res://scripts/Solar System/orbit.gd" id="1_ms4ed"]
+
+[node name="Orbit" type="MeshInstance3D"]
+script = ExtResource("1_ms4ed")

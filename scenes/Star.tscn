@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://dh030d50mmx3e"]
+
+[ext_resource type="Script" uid="uid://cmw04e3doufah" path="res://scripts/Solar System/Star.gd" id="1_70vqf"]
+
+[node name="Star" type="Node3D"]
+script = ExtResource("1_70vqf")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+
+[node name="Orbiters" type="Node3D" parent="."]
+
+[node name="Orbits" type="Node3D" parent="."]

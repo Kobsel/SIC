@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0djea8gc32k3"]
+
+[sub_resource type="GDScript" id="GDScript_1srou"]
+script/source = "extends Node3D
+
+@export var moon_name: String = \"Luna\"
+@export var radius: float = 0.2
+@export var distance_to_planet: float = 2.0
+@export var orbit_speed: float = 1.0
+
+var angle: float = 0.0
+
+func _ready():
+	setup_visual()
+	position = Vector3(distance_to_planet, 0, 0)  # local space, relative to planet
+
+func setup_visual():
+	var mesh_instance = $Visual
+	if mesh_instance and mesh_instance is MeshInstance3D:
+		var sphere = SphereMesh.new()
+		sphere.radius = radius
+		sphere.height = radius * 2
+		mesh_instance.mesh = sphere
+
+func orbital_movement(delta):
+	angle += orbit_speed * delta
+	var x = cos(angle) * distance_to_planet
+	var z = sin(angle) * distance_to_planet
+	position = Vector3(x, 0, z)
+"
+
+[node name="Moon" type="Node3D"]
+script = SubResource("GDScript_1srou")
+
+[node name="Visual" type="MeshInstance3D" parent="."]

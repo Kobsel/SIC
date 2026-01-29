@@ -1,0 +1,121 @@
+[gd_scene load_steps=2 format=3 uid="uid://ce71a4bdn8yu2"]
+
+[sub_resource type="GDScript" id="GDScript_xtblf"]
+script/source = "class_name Planet
+
+extends Node3D
+
+
+@export var radius: float = 1.0
+@export var distance_to_sun: float = 10.0
+@export var orbit_speed: float = 1.0
+@export var planet_name: String = \"Earth\"
+@export var orbit: Orbit
+
+
+var MoonScene = preload(\"res://scenes/Moon.tscn\")
+
+const G = 6.67430e-11
+var central_mass = 1000000
+
+var angle: float = 0.0
+
+
+func _ready():
+	setup_visual()
+	# Position planet at a distance from the origin (sun)
+	global_position = Vector3(distance_to_sun, 0, 0)
+	
+	add_moon(0.01, 2)
+	
+	self.orbit = Orbit.new(11, 0.5, 0, 0, 0)
+	get_parent().add_child(orbit)
+	orbit.draw_orbit()
+	
+
+func setup_visual():
+	var mesh_instance = $Visual
+	if mesh_instance and mesh_instance is MeshInstance3D:
+		var sphere = SphereMesh.new()
+		sphere.radius = radius
+		sphere.height = radius * 2
+		mesh_instance.mesh = sphere
+
+func orbital_movement(delta):
+	angle += orbit_speed * delta
+	var x = cos(angle) * distance_to_sun
+	var z = sin(angle) * distance_to_sun
+	position = Vector3(x, 0, z)
+
+
+
+
+func add_moon(radius: float, distance: float):
+	var moon = MoonScene.instantiate()
+	moon.radius = radius
+	moon.distance_to_planet = distance
+	moon.orbit_speed = 1
+	get_parent().get_parent().dictionary[\"moon\"] = moon  # Optional variation
+	$MoonsContainer.add_child(moon)
+
+
+
+func get_satellite_position(t: float) -> Vector3:
+	
+	var a = self.orbit.a
+	var e = self.orbit.e
+	var inclination_deg = self.orbit.inclination_deg
+	var omega_deg = self.orbit.omega_deg
+	var big_omega_deg = self.orbit.big_omega_deg
+	
+	var mean_motion = sqrt(G * central_mass / pow(a, 3))  # normalized units
+	var M = mean_motion * t
+	var E = solve_kepler(M, e)
+	var nu = eccentric_to_true_anomaly(E, e)
+	var local_pos = position_in_orbit(a, e, nu)
+
+	var inclination = deg_to_rad(inclination_deg)
+	var omega = deg_to_rad(omega_deg)
+	var big_omega = deg_to_rad(big_omega_deg)
+
+	var rot = (
+			Basis(Vector3.UP, big_omega) *
+			Basis(Vector3.RIGHT, inclination) *
+			Basis(Vector3.UP, omega)
+			)
+			
+	
+
+	return rot * local_pos
+
+
+
+func solve_kepler(M: float, e: float, tolerance: float = 1e-6) -> float:
+	var E = M
+	while true:
+		var f = E - e * sin(E) - M
+		var f_prime = 1 - e * cos(E)
+		var delta = -f / f_prime
+		E += delta
+		if abs(delta) < tolerance:
+			break
+	return E
+
+func eccentric_to_true_anomaly(E: float, e: float) -> float:
+	return atan2(sqrt(1 - e * e) * sin(E), cos(E) - e)
+
+
+
+func position_in_orbit(a: float, e: float, nu: float) -> Vector3:
+	var r = a * (1 - e * e) / (1 + e * cos(nu))
+	var x = r * cos(nu)
+	var z = r * sin(nu)
+	return Vector3(x, 0, z)
+"
+
+[node name="Planet" type="Node3D"]
+script = SubResource("GDScript_xtblf")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+
+[node name="MoonsContainer" type="Node3D" parent="."]

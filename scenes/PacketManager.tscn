@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7yq8xm3n4p5r"]
+
+[ext_resource type="Script" path="res://scripts/managers/PacketManager.gd" id="1_packet_manager"]
+
+[node name="PacketManager" type="Node"]
+script = ExtResource("1_packet_manager")

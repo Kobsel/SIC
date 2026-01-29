@@ -1,0 +1,44 @@
+[gd_scene load_steps=10 format=3 uid="uid://g61pn1ugp84i"]
+
+[ext_resource type="Script" uid="uid://0ycybvwjpv16" path="res://scripts/Solar System/solar_system.gd" id="1_228jm"]
+[ext_resource type="Script" uid="uid://qryvqn37h6mg" path="res://scripts/camera_rig.gd" id="3_teypr"]
+[ext_resource type="Texture2D" uid="uid://bghouwm0q88lm" path="res://textures/panorama_image.png" id="4_vk2cv"]
+[ext_resource type="PackedScene" uid="uid://disltuwgaw53q" path="res://scenes/GUI/GUICanvas.tscn" id="5_sjaf3"]
+[ext_resource type="Script" uid="uid://cd8fuidre3w85" path="res://scripts/Solar System/grid.gd" id="8_yjurn"]
+
+[sub_resource type="GDScript" id="GDScript_teypr"]
+script/source = "extends Camera3D
+"
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_ol65s"]
+panorama = ExtResource("4_vk2cv")
+
+[sub_resource type="Sky" id="Sky_8ogpx"]
+sky_material = SubResource("PanoramaSkyMaterial_ol65s")
+
+[sub_resource type="Environment" id="Environment_228jm"]
+background_mode = 2
+sky = SubResource("Sky_8ogpx")
+glow_enabled = true
+glow_blend_mode = 1
+
+[node name="Solar_system" type="Node3D"]
+script = ExtResource("1_228jm")
+
+[node name="CameraRig" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+script = ExtResource("3_teypr")
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+keep_aspect = 0
+current = true
+script = SubResource("GDScript_teypr")
+
+[node name="Grid" type="MeshInstance3D" parent="."]
+transform = Transform3D(150.87, 0, 0, 0, 150.87, 0, 0, 0, 150.87, 0, 0, 0)
+script = ExtResource("8_yjurn")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_228jm")
+
+[node name="GuiCanvas" parent="." instance=ExtResource("5_sjaf3")]

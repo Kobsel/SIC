@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3 uid="uid://cqtniuhb6rpmn"]
+
+[ext_resource type="Script" uid="uid://dunacnqcr1cib" path="res://scripts/GUI/transmission_element.gd" id="1_yqsn8"]
+
+[node name="TransmissionElement" type="PanelContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_yqsn8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "ID:"
+
+[node name="IDText" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "----"
+
+[node name="Label4" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "From:"
+
+[node name="From Text" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "----"
+
+[node name="Label3" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "To:"
+
+[node name="To Text" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "----"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Status:"
+
+[node name="StatusText" type="Label" parent="HBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "----"
+
+[node name="Start_Button" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+focus_mode = 0
+text = "start"
+
+[node name="Stop_Button" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+focus_mode = 0
+text = "stop"
+
+[node name="DeleteButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+focus_mode = 0
+text = "Delete"

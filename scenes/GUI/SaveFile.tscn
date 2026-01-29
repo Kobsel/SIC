@@ -1,0 +1,81 @@
+[gd_scene load_steps=4 format=3 uid="uid://hkjavcdpirbj"]
+
+[ext_resource type="Theme" uid="uid://cpygudpj2nxua" path="res://gui_styles/font_theme.tres" id="1_d05eh"]
+[ext_resource type="Script" uid="uid://dnr1kf7wl7l12" path="res://scripts/GUI/save_file.gd" id="1_qbpnv"]
+[ext_resource type="StyleBox" uid="uid://bynue583mbvag" path="res://gui_styles/Planet_Editor.tres" id="2_yigab"]
+
+[node name="SaveFile" type="PanelContainer"]
+anchors_preset = -1
+anchor_left = 0.342
+anchor_top = 0.407
+anchor_right = 0.66
+anchor_bottom = 0.593
+offset_left = 0.0159912
+offset_top = 0.264008
+offset_right = -0.320007
+offset_bottom = -0.264038
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_d05eh")
+theme_override_styles/panel = ExtResource("2_yigab")
+script = ExtResource("1_qbpnv")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Save New Scene:"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "File Name: "
+
+[node name="LineEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="SaveButton" type="Button" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Save"
+
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Cancel"
+
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="."]
+title = "Overwrite File?"
+initial_position = 2
+size = Vector2i(300, 100)
+dialog_text = "File already exists. Overwrite?"

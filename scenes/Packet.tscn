@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvgyuec5e8kwt"]
+
+[ext_resource type="Script" uid="uid://5w60t6hbafce" path="res://scripts/Communication/packet.gd" id="1_k66ms"]
+
+[node name="Node3D" type="Node3D"]
+script = ExtResource("1_k66ms")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
